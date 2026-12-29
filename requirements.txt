@@ -1,0 +1,4 @@
+psutil>=5.9
+requests>=2.28
+# Optional: adds a summary chart to the end-of-training message
+matplotlib>=3.5

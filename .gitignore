@@ -1,0 +1,13 @@
+# Secrets
+.env
+config.env
+
+# Monitor output
+monitor_output/
+gpu_monitor_log.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
